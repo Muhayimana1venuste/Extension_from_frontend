@@ -1,0 +1,283 @@
+body {
+  background-color:rgb(189, 183, 189);
+}
+/* #myflex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+} */
+.div1 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  color: aliceblue;
+  font-size: 16px;
+  font-weight: bold;
+  gap: 20px;
+  opacity: 1;
+}
+.subdiv1 {
+  border: none;
+  background-color: rgb(92, 89, 89);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+#leftheader{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  float: right;
+  gap:20px;
+}
+.brightness{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.subbrightness {
+  border: none;
+  background-color:white;
+  justify-content: center;
+  align-items: center;
+  text-align: right;
+  display: flex;
+  width: 20px;
+  height: 15px;
+  border-radius: 5px;
+}
+.subdiv1:hover {
+  border: none;
+  background-color: rgb(188, 185, 185);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  box-shadow: 2px 1px 1px gold;
+  cursor: pointer;
+}
+.containerextension {
+  display: flex;
+    flex-direction: row;
+  justify-content: space-between;
+  padding-left: 25px;
+  padding-right: 25px;
+  align-items: center;
+  border: none;
+  background-color: rgb(54, 54, 69);
+  border-radius: 10px;
+}
+.div2 {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-direction: row;
+  float: right;
+}
+.containerlist {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: none;
+  border: none;
+  padding-top: 40px;
+}
+#button1 {
+  background-color: rgb(125, 63, 63);
+  border: none;
+  border-radius: 10px;
+  height: 30px;
+  cursor: pointer;
+  width: 40px;
+}
+#button2 {
+  background-color: rgb(41, 41, 107);
+  border: none;
+  border-radius: 40%;
+  height: 30px;
+  cursor: pointer;
+  width: 60px;
+  color: aliceblue;
+}
+#button1:hover {
+  background-color: goldenrod;
+  border: none;
+  border-radius: 10px;
+  height: 30px;
+  cursor: pointer;
+  width: 40px;
+}
+#button2:hover {
+  background-color: green;
+  border: none;
+  border-radius: 40%;
+  height: 30px;
+  cursor: pointer;
+  width: 60px;
+  color: white;
+}
+#button3 {
+  background-color: rgb(44, 44, 113);
+  border: none;
+  border-radius: 40%;
+  height: 30px;
+  width: 60px;
+  cursor: pointer;
+  color: aliceblue;
+}
+#button3:hover {
+  color:black;
+  background-color: greenyellow;
+  cursor: pointer;
+  
+}
+
+.lastbutton {
+  border: 1px inset wheat;
+  background-color: rgb(35, 35, 48);
+  color: aliceblue;
+  border-radius: 20px;
+  height: 30px;
+  width: 80px;
+}
+.lastbutton:hover {
+  border: 1px inset wheat;
+  background-color:purple;
+  color: aliceblue;
+  border-radius: 20px;
+  height: 30px;
+  width: 80px;
+  box-shadow: 1px 1px 1px green;
+  cursor: pointer;
+}
+
+.divcontainer1 {
+  float: right;
+  background-color: rgb(90, 49, 49);
+  border-radius: 50%;
+  width: 40px;
+  height: 20px;
+  justify-content: right;
+  align-items: center;
+  display: flex;
+}
+.divcontainer1:hover {
+  float: left;
+  background-color: peru;
+  border-radius: 50%;
+  width: 40px;
+  height: 20px;
+  justify-content: left;
+  align-items: center;
+  display: flex;
+}
+.img-control {
+  float: left;
+  background-color: rgb(129, 128, 128);
+  border-radius: 50%;
+  width: 40px;
+  height: 20px;
+  justify-content: left;
+  align-items: center;
+  display: flex;
+}
+.img-control:hover {
+  float: left;
+  background-color: green;
+  border-radius: 50%;
+  width: 40px;
+  height: 20px;
+  justify-content: right;
+  align-items: center;
+  display: flex;
+}
+
+.div3 {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  height: auto;
+  width: 270px;
+  padding: 20px;
+}
+.mydiv {
+  color: aliceblue;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 300px;
+  gap: 20px;
+}
+.img-box1 {
+  height: 40px;
+  width: 40px;
+  background-color: aliceblue;
+  border-radius: 10px;
+  border: none;
+}
+.img-box2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 100px;
+  background-color: rgba(199, 201, 203, 0.849);
+  border-radius: 10px;
+  border: none;
+}
+.mydiv2 {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
+.design1 {
+  height: 160px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px inset white;
+  background-color: rgb(62, 62, 68);
+  border-radius: 20px;
+}
+.container1 {
+  gap: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+#container2 {
+  display: flex;
+  gap: 50px;
+  align-items: start;
+  height: 100vh;
+  justify-content: center;
+}
+#supercontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: normal;
+  height: 100vh;
+}
+.setting{
+  color: azure;
+}
